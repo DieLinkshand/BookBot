@@ -8,4 +8,4 @@ The Goal of this program is, to take a book as an `.txt`-file and then count the
 The Output is a simple but structured report
 
 ## How to use the Program
-If you want to use the program, then you have to run the `main.py` and add an argument
+If you want to use the program, then you have to run the `main.py` and add an argument (the path to a book file)
